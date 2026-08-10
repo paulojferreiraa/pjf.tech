@@ -5,48 +5,96 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio</title>
-    <link rel="stylesheet" href="styles/style.css">
+    <title>Portfólio | Paulo Junior Ferreira</title>
+    <!-- Fonte Inter via Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style_index.css">
 </head>
 
 <body>
     <header class="cabecalho">
-        <nav class="cabecalho__menu">
-            <a class="cabecalho__menu__link"<link rel="stylesheet" href="index.html">Início</a>
-            <a class="cabecalho__menu__link"<link rel="stylesheet" href="about.html">Sobre mim</a>
-        </nav>
+        <div class="cabecalho__container">
+            <span class="logo">&lt;PJF /&gt;</span>
+            <nav class="cabecalho__menu">
+                <a class="cabecalho__menu__link cabecalho__menu__link--ativo" href="index.html">Início</a>
+                <a class="cabecalho__menu__link" href="about.html">Sobre mim</a>
+                <a class="cabecalho__menu__link" href="projects.html">Projetos</a>
+            </nav>
+        </div>
     </header>
-        <img class="qrcode" src="assts/Untitled.png" alt="qrcode">
-    <main class="apresentacao">
-        <section class="apresentacao__conteudo">
-            <h1 class="apresentacao__conteudo__titulo">Transforme sua presença digital com um Front-end de alto nível, <strong 
-            class="titulo-destaque">com interfaces modernas!
-            </strong></h1>
-            <p class="apresentacao__conteudo__texto">Crio experiências digitais modernas e responsivas que geram credibilidade, engajam usuários e fortalecem sua presença digital. Solicite orçamento sem compromisso.</p>
-            <div class="apresentacao__links">
-                <h2 class="apresentacao__links__subtitulo"> Acesse minhas redes:</h2>
-                
-                
-                <a class="apresentacao__links__navegacao" href="https://w.app/41995885907">WhatsApp
-                    <img src="assts/whatsapp.png" alt="Imagem do whatsapp"></a>
-                
-                <a class="apresentacao__links__navegacao" href="https://www.linkedin.com/in/paulo-junior-ferreira-b29650188/">Linkedin 
-                    <img src="assts/linkedin.png" alt="Imagem do linkedin">
-                </a>    
-                <a class="apresentacao__links__navegacao" href="https://www.instagram.com/_paulojferreira/">Instagram
-                    <img src="assts/instagram.png" alt="Imagem do Instagram">
-                </a>
-                <a class="apresentacao__links__navegacao" href="https://github.com/paulojferreiraa">GitHub
-                    <img src="assts/github.png" alt="">
-                </a>
 
+    <main class="hero-container">
+        <!-- Coluna de Texto e Apresentação -->
+        <section class="hero__conteudo">
+            <div class="status-disponivel">
+                <span class="ponto-status"></span>
+                <span>Disponível para novos projetos</span>
+            </div>
+
+            <h1 class="hero__titulo">
+                Transforme sua presença digital com um Front-end de alto nível e 
+                <strong class="titulo-destaque">interfaces modernas.</strong>
+            </h1>
+            
+            <p class="hero__texto">
+                Crio experiências digitais responsivas e de alta performance que geram credibilidade, engajam usuários e impulsionam seu negócio no ambiente web.
+            </p>
+
+            <!-- Botão de Ação Direta -->
+            <div class="hero__cta">
+                <a class="btn-principal" href="https://wa.me/5541995885907" target="_blank" rel="noopener noreferrer">
+                    Solicitar Orçamento
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+
+            <!-- Redes Sociais em Grid Moderno -->
+            <div class="hero__redes">
+                <h2 class="subtitulo-redes">Acesse minhas redes:</h2>
                 
+                <div class="grid-redes">
+                    <a class="card-rede" href="https://wa.me/5541995885907" target="_blank" rel="noopener noreferrer">
+                        <img src="assts/whatsapp.png" alt="WhatsApp">
+                        <span>WhatsApp</span>
+                    </a>
+                    
+                    <a class="card-rede" href="https://www.linkedin.com/in/paulo-junior-ferreira-b29650188/" target="_blank" rel="noopener noreferrer">
+                        <img src="assts/linkedin.png" alt="LinkedIn">
+                        <span>LinkedIn</span>
+                    </a>    
+                    
+                    <a class="card-rede" href="https://www.instagram.com/_paulojferreira/" target="_blank" rel="noopener noreferrer">
+                        <img src="assts/instagram.png" alt="Instagram">
+                        <span>Instagram</span>
+                    </a>
+
+                    <a class="card-rede" href="https://github.com/paulojferreiraa" target="_blank" rel="noopener noreferrer">
+                        <img src="assts/github.png" alt="GitHub">
+                        <span>GitHub</span>
+                    </a>
+                </div>
             </div>
         </section>
-        <img class="apresentacao__imagem" src="assts/programacao01.png" alt="Foto da Paulo programando">
+
+        <!-- Coluna Visual / Mídia -->
+        <div class="hero__midia">
+            <div class="card-foto-wrapper">
+                <div class="card-foto">
+                    <img class="hero__imagem" src="assts/programacao01.jpeg" alt="Foto do Paulo Junior programando">
+                </div>
+            </div>
+            
+            <div class="card-qrcode">
+                <img class="qrcode" src="assts/Untitled.png" alt="QR Code para contato rápido">
+                <span>Escaneie para contato direto</span>
+            </div>
+        </div>
     </main>
+
     <footer class="rodape">
-        <p>Desenvolvido por Paulo Junior Ferreira</p>
+        <p>Desenvolvido por <strong>Paulo Junior Ferreira</strong> &copy; 2026</p>
     </footer>
 </body>
 

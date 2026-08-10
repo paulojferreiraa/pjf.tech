@@ -1,32 +1,190 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sobre Mim | Paulo Junior Ferreira</title>
+    <!-- Fonte Inter & Lucide Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/style.css">
 </head>
-    <title>Sobre mim</title>
+
 <body>
     <header class="cabecalho">
-        <nav class="cabecalho__menu">
-            <a class="cabecalho__menu__link"<link rel="stylesheet" href="index.html">Início</a>
-            <a class="cabecalho__menu__link"<link rel="stylesheet" href="about.html">Sobre mim</a>
-        </nav>
+        <div class="cabecalho__container">
+            <span class="logo">&lt;PJF /&gt;</span>
+            <nav class="cabecalho__menu">
+                <a class="cabecalho__menu__link" href="index.html">Início</a>
+                <a class="cabecalho__menu__link cabecalho__menu__link--ativo" href="about.html">Sobre mim</a>
+                <a class="cabecalho__menu__link" href="projects.html">Projetos</a>
+            </nav>
+        </div>
     </header>
-    <img class="qrcode" src="assts/Untitled.png" alt="qrcode">
-    <main class="apresentacao">
-       <section class="apresentacao__conteudo">
-            <h1 class="apresentacao__conteudo__titulo">Sobre mim</h1>
-                <p class="apresentacao__conteudo__texto"> Sou Paulo Junior Ferreira, desenvolvedor web formado em Análise e Desenvolvimento de Sistemas, com pós-graduação em Gestão de TI e Segurança Cibernética. Atuo na criação de soluções digitais modernas, seguras e alinhadas aos objetivos de cada negócio. </p>
-             <p class="apresentacao__conteudo__texto">Desenvolvo sites e interfaces responsivas e fáceis de usar, com foco em usabilidade, desempenho e experiência do usuário, ajudando empresas e profissionais a fortalecerem sua presença digital e transmitirem mais credibilidade no ambiente online.</p>
 
-       </section>
-       <img class="apresentacao__imagem" src="assts/programacao01.png" alt="Foto da Paulo programando">
+    <main class="layout-grid">
+        <!-- Coluna Esquerda: Cartão de Perfil & Contato -->
+        <aside class="sidebar-perfil">
+            <div class="card-perfil">
+                <div class="avatar-container">
+                    <img src="assts/programacao01.jpeg" alt="Paulo Junior Ferreira" class="avatar-img">
+                    <span class="status-badge" title="Disponível para oportunidades"></span>
+                </div>
+                
+                <h1 class="nome-perfil">Paulo Junior Ferreira</h1>
+                <p class="cargo-perfil">Analista de Suporte &amp; Dev Front-end</p>
+                
+                <div class="divisor"></div>
+
+                <div class="info-contato">
+                    <div class="info-item">
+                        <span class="info-label">Localização</span>
+                        <span class="info-valor">Curitiba - PR</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">E-mail</span>
+                        <a href="mailto:paulojferreira1999@outlook.com" class="info-link">paulojferreira1999@outlook.com</a>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">WhatsApp</span>
+                        <a href="https://w.app/41995885907" target="_blank" class="info-link">(41) 99588-5907</a>
+                    </div>
+                </div>
+
+                <div class="divisor"></div>
+
+                <div class="habilidades-sidebar">
+                    <h3 class="subtitulo-curto">Competências</h3>
+                    <div class="tags-habilidades">
+                        <span class="tag">Suporte &amp; Hardware</span>
+                        <span class="tag">Segurança Cibernética</span>
+                        <span class="tag">Gestão de TI</span>
+                        <span class="tag">Service Desk</span>
+                        <span class="tag">Front-end</span>
+                        <span class="tag">Redes &amp; Backup</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Coluna Direita: Detalhes Profissionais -->
+        <section class="conteudo-principal">
+            
+            <!-- Resumo e Objetivo -->
+            <article class="card-conteudo">
+                <h2 class="subtitulo-secao">
+                    <span class="icone-destaque">👤</span> Biografia Profissional
+                </h2>
+                <p class="texto-biografia">
+                    Profissional de TI com sólida vivência em suporte técnico, gestão de chamados via Service Desk e implementação de soluções tecnológicas. Especializado em Segurança Cibernética e Gestão de TI, combino visão de infraestrutura com paixão pelo desenvolvimento Front-end para entregar sistemas eficientes e modernos.
+                </p>
+                
+                <div class="card-objetivo">
+                    <h3>Objetivo Profissional</h3>
+                    <p>Atuar como QA/Tester, Analista de Sistemas ou Analista de Suporte de Sistemas, aplicando conhecimentos em tecnologia, testes, análise e resolução de problemas para garantir a qualidade dos sistemas, otimizar processos e contribuir para a melhoria contínua da organização.</p>
+                </div>
+            </article>
+
+            <!-- Trajetória Profissional -->
+            <article class="card-conteudo">
+                <h2 class="subtitulo-secao">
+                    <span class="icone-destaque">💼</span> Experiência Profissional
+                </h2>
+                
+                <div class="timeline">
+                    <!-- Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Analista de Suporte Técnico</h3>
+                                <span class="badge-periodo">2022 - Presente</span>
+                            </div>
+                            <span class="empresa-nome">Instituto das Cidades Inteligentes (ICI)</span>
+                            <ul class="lista-funcoes">
+                                <li>Instalação, manutenção de softwares/hardwares, backup de dados e análise de logs.</li>
+                                <li>Criação de documentação técnica, guias e treinamento para usuários finais.</li>
+                                <li>Gestão completa de chamados, prazos e atendimento via Service Desk.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Suporte Técnico</h3>
+                                <span class="badge-periodo">2022</span>
+                            </div>
+                            <span class="empresa-nome">Instituto das Cidades Inteligentes (ICI)</span>
+                            <ul class="lista-funcoes">
+                                <li>Suporte ao Call Center 156, áreas administrativas e colaboradores em Home Office.</li>
+                                <li>Controle de inventários, acompanhamento de planilhas e testes funcionais de softwares.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Assistente Administrativo</h3>
+                                <span class="badge-periodo">2017 - 2022</span>
+                            </div>
+                            <span class="empresa-nome">Instituto das Cidades Inteligentes (ICI)</span>
+                            <ul class="lista-funcoes">
+                                <li>Indexação em sistemas GED para setores de RH e Financeiro.</li>
+                                <li>Atendimento ao cliente e suporte no gerenciamento de requisições.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Formação Acadêmica -->
+            <article class="card-conteudo">
+                <h2 class="subtitulo-secao">
+                    <span class="icone-destaque">🎓</span> Formação Acadêmica
+                </h2>
+                
+                <div class="grid-formacao">
+                    <div class="card-formacao destaque-borda">
+                        <span class="badge-ano">2025</span>
+                        <h4>Pós-graduação em Segurança e Defesa Cibernética</h4>
+                        <p>Centro Universitário UNINTER</p>
+                    </div>
+
+                    <div class="card-formacao">
+                        <span class="badge-ano">2024</span>
+                        <h4>Pós-graduação em Gestão de TI</h4>
+                        <p>Centro Universitário UNINTER</p>
+                    </div>
+
+                    <div class="card-formacao">
+                        <span class="badge-ano">2022</span>
+                        <h4>Análise e Desenvolvimento de Sistemas</h4>
+                        <p>Centro Universitário UNINTER</p>
+                    </div>
+
+                    <div class="card-formacao">
+                        <span class="badge-ano">2017</span>
+                        <h4>Técnico em Administração</h4>
+                        <p>SENAI</p>
+                    </div>
+                </div>
+            </article>
+
+        </section>
     </main>
+
     <footer class="rodape">
-        <p>Desenvolvido por Paulo Junior Ferreira</p>
+        <p>Desenvolvido por <strong>Paulo Junior Ferreira</strong> &copy; 2026</p>
     </footer>
 </body>
+
 </html>
- 

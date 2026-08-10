@@ -1,0 +1,326 @@
+/* ==========================================================================
+   5. PÁGINA DE PROJETOS (projects.html)
+   ========================================================================== */
+
+/* Container Principal de Projetos */
+.projetos-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    flex: 1;
+}
+
+/* Cabeçalho da Seção de Projetos */
+.projetos__cabecalho {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 3rem auto;
+}
+
+.projetos__titulo {
+    font-size: 2.25rem;
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.02em;
+}
+
+    
+/* Grid para alinhar os cards lado a lado */
+.grid-projetos-basico {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+/* Estrutura principal do Card */
+.card-basico {
+    background-color: var(--bg-card, #151d30);
+    border: 1px solid var(--borda-card, rgba(255, 255, 255, 0.1));
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+/* Efeito ao passar o mouse sobre o card */
+.card-basico:hover {
+    transform: translateY(-4px);
+    border-color: var(--cor-primaria, #38bdf8);
+}
+
+/* Área da imagem */
+.card-basico__imagem img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Conteúdo interno */
+.card-basico__conteudo {
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-basico__conteudo h3 {
+    font-size: 1.1rem;
+    color: var(--texto-principal, #ffffff);
+    margin-bottom: 0.5rem;
+}
+
+.card-basico__conteudo p {
+    font-size: 0.875rem;
+    color: var(--texto-secundario, #94a3b8);
+    line-height: 1.5;
+    margin-bottom: 1rem;
+    flex: 1;
+}
+
+/* Tags de tecnologias */
+.card-basico__tags {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.25rem;
+}
+
+.card-basico__tags span {
+    font-size: 0.75rem;
+    background-color: rgba(56, 189, 248, 0.1);
+    color: var(--cor-primaria, #38bdf8);
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* Botões de links */
+.card-basico__links {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.btn-link {
+    flex: 1;
+    text-align: center;
+    padding: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--texto-principal, #ffffff);
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--borda-card, rgba(255, 255, 255, 0.1));
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.btn-link--destaque {
+    background-color: var(--cor-primaria, #38bdf8);
+    color: #090d16;
+    border: none;
+}
+
+.btn-link--destaque:hover {
+    background-color: #0284c7;
+    color: #ffffff;
+}
+.projetos__subtitulo {
+    color: var(--texto-secundario);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Grid Principal de Cards */
+.grid-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+/* Card Interativo do Projeto */
+.card-projeto {
+    background: var(--bg-card);
+    border: 1px solid var(--borda-card);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    backdrop-filter: blur(10px);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+    will-change: transform;
+}
+
+.card-projeto:hover,
+.card-projeto:focus-within {
+    transform: translateY(-6px);
+    border-color: var(--cor-primaria);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4), 0 0 20px var(--cor-primaria-glow);
+}
+
+/* Área da Imagem e Badge */
+.card-projeto__imagem-container {
+    position: relative;
+    width: 100%;
+    height: 190px;
+    overflow: hidden;
+}
+
+.card-projeto__imagem {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card-projeto:hover .card-projeto__imagem {
+    transform: scale(1.05);
+}
+
+.badge-categoria {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(9, 13, 22, 0.85);
+    border: 1px solid var(--borda-card);
+    color: var(--cor-primaria);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.3rem 0.75rem;
+    border-radius: 20px;
+    backdrop-filter: blur(4px);
+    z-index: 2;
+}
+
+/* Conteúdo do Card */
+.card-projeto__conteudo {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-projeto__titulo {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--texto-principal);
+    margin-bottom: 0.5rem;
+}
+
+.card-projeto__descricao {
+    font-size: 0.875rem;
+    color: var(--texto-secundario);
+    line-height: 1.6;
+    margin-bottom: 1.25rem;
+    flex: 1;
+}
+
+/* Tags de Tecnologias */
+.card-projeto__techs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.tech-tag {
+    font-size: 0.725rem;
+    color: var(--cor-primaria);
+    background: var(--cor-primaria-glow);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    padding: 0.22rem 0.65rem;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* Botões de Ação do Card */
+.card-projeto__links {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.btn-card {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1rem;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-codigo {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--borda-card);
+    color: var(--texto-principal);
+}
+
+.btn-codigo img,
+.btn-codigo svg {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+.btn-codigo:hover,
+.btn-codigo:focus {
+    background: var(--bg-card-hover);
+    border-color: var(--texto-secundario);
+    color: #ffffff;
+}
+
+.btn-demo {
+    background: var(--cor-primaria);
+    color: #090d16;
+    border: 1px solid transparent;
+}
+
+.btn-demo:hover,
+.btn-demo:focus {
+    background: #0284c7;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+}
+
+/* Ajuste Responsivo para Dispositivos Móveis */
+@media (max-width: 600px) {
+    .projetos-container {
+        margin: 1rem auto;
+        padding: 0 1rem;
+    }
+
+    .projetos__cabecalho {
+        margin-bottom: 2rem;
+    }
+
+    .projetos__titulo {
+        font-size: 1.75rem;
+    }
+
+    .grid-projetos {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .card-projeto__links {
+        flex-direction: column;
+    }
+
+    .btn-card {
+        padding: 0.75rem 1rem;
+    }
+}
